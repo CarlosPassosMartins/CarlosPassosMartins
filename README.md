@@ -1,16 +1,19 @@
-## Hi there 👋
+# Carlos Martins
 
-<!--
-**CarlosPassosMartins/CarlosPassosMartins** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Desenvolvedor Web | Front-end & Full Stack**
 
-Here are some ideas to get you started:
+Estudante de Desenvolvimento de Sistemas focado em construir aplicações web funcionais
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠️ Stack Principal
+
+- **Front-end:** React, TypeScript, JavaScript (ES6+), SCSS, HTML5/CSS3
+- **Back-end & DB:** Python (Flask), MySQL, PostgreSQL
+- **Ferramentas:** Git, GitHub, Figma, VSCode
+
+---
+
+### 🎓 Formação
+
+- **Técnico em Desenvolvimento de Sistemas** — Escola Ana Vanda *(Início: 2026 – Atual)*
